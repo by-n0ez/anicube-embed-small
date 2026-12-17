@@ -1,0 +1,11 @@
+Animeison
+Copyright 2026 by-n0ez (AniCube)
+
+Animeison includes materials from multilingual-e5-small.
+Copyright (c) Microsoft Corporation
+Upstream model: https://huggingface.co/intfloat/multilingual-e5-small
+Upstream project: https://github.com/microsoft/unilm/tree/master/e5
+Upstream license: MIT, included in LICENSE-MIT.
+
+AniCube fine-tuned the base checkpoint for anime retrieval. The tokenizer
+and model packaging retain the upstream format.
